@@ -1081,6 +1081,16 @@
       ]
     },
     {
+      "id": "laplace",
+      "name": "라플라스",
+      "description": "IT 업계 사람들이 토요일 저녁 청담에서 세 번 만나는 연애 모임",
+      "category": "meetup",
+      "links": [
+        { "label": "홈페이지", "url": "https://www.thepartywell.com/parties/category/networking/laplace-1212" },
+        { "label": "인스타그램", "url": "https://www.instagram.com/theparty_laplace" }
+      ]
+    },
+    {
       "id": "teamh4c",
       "name": "TeamH4C",
       "description": "해킹 관련 컨퍼런스",
